@@ -1,9 +1,10 @@
 # MoonTech
 **Nos desvelamos para ti.**
 
-<img src="https://i.imgur.com/jLSvLIt.jpeg" alt="Descripción de la Imagen" width="200"/>
-
-Bienvenido a la wiki de MoonTech. Aquí encontrarás toda la documentación relacionada con el desarrollo y la estructura de nuestro equipo.
+<div style="display: flex; align-items: center;">
+  <img src="https://i.imgur.com/jLSvLIt.jpeg" alt="Descripción de la Imagen" width="200" style="margin-right: 20px;"/>
+  <p>Bienvenido a la wiki de MoonTech. Aquí encontrarás toda la documentación relacionada con el desarrollo y la estructura de nuestro equipo.</p>
+</div>
 
 ## Tabla de Contenidos
 
