@@ -16,6 +16,8 @@
 - [Proceso de Revisión de Código](#proceso-de-revisión-de-código)
 - [Métricas de Entrega](#métricas-de-entrega)
 - [Liberación y Despliegue](#liberación-y-despliegue)
+- [Actividades](#actividades)
+- [Próximos Documentos](#próximos-documentos)
 
 ## Estructura del Repositorio
 
@@ -30,12 +32,18 @@
 | [Métricas de Entrega](./07-delivery-metrics)           | Documentos relacionados con las métricas de entrega de cada Sprint |
 | [Liberación y Despliegue](./08-release-and-deployment) | Documentos relacionados con la liberación y el despliegue    |
 
-
 ## Actividades
 
-| **Actividad**                         | **Descripción**                                              | **Estado**       |
-| ------------------------------------ | ------------------------------------------------------------ | ---------------- |
-| [Trabajo en la propuesta para Neoris](https://github.com/p0yo7/MoonTech/blob/main/Trabajo%20en%20la%20propuesta%20para%20Neoris_MoonTech.pdf)  | Elaborar y afinar la propuesta que será presentada a Neoris. | Finalizado        |
-| Preparación Socio Formador           | Preparar el material y plan para el socio formador.          | Pendiente        |
+| **Actividad**                                                 | **Descripción**                                              | **Estado**       |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------- |
+| [Trabajo en la propuesta para Neoris](https://github.com/p0yo7/MoonTech/blob/main/Trabajo%20en%20la%20propuesta%20para%20Neoris_MoonTech.pdf) | Elaborar y afinar la propuesta que será presentada a Neoris. | Finalizado       |
+| [Preparación Socio Formador](https://github.com/p0yo7/MoonTech/blob/main/Preparaci%C3%B3n%20Socio%20Formador%20-%20MoonTech.pdf) | Preparar el material y plan para el socio formador.          | Pendiente        |
 
+## Próximos Documentos
 
+- **Presentación preliminar de su propuesta a Neoris**
+- **Workshop Neoris: Metodología Ágil**
+- **Presentación Inicial**
+- **Entrega parcial**
+- **Entrega final reto**
+- **Presentaciones finales**
