@@ -37,7 +37,7 @@
 | **Actividad**                                                 | **Descripción**                                              | **Estado**       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------- |
 | [Trabajo en la propuesta para Neoris](https://github.com/p0yo7/MoonTech/blob/main/Trabajo%20en%20la%20propuesta%20para%20Neoris_MoonTech.pdf) | Elaborar y afinar la propuesta que será presentada a Neoris. | Finalizado       |
-| [Preparación Socio Formador](https://github.com/p0yo7/MoonTech/blob/main/Preparaci%C3%B3n%20Socio%20Formador%20-%20MoonTech.pdf) | Preparar el material y plan para el socio formador.          | Pendiente        |
+| [Preparación Socio Formador](https://github.com/p0yo7/MoonTech/blob/main/Preparaci%C3%B3n%20Socio%20Formador%20-%20MoonTech.pdf) | Preparar el material y plan para el socio formador.          | Finalizado        |
 
 ## Próximos Documentos
 
