@@ -17,7 +17,6 @@
 - [Métricas de Entrega](#métricas-de-entrega)
 - [Liberación y Despliegue](#liberación-y-despliegue)
 - [Actividades](#actividades)
-- [Próximos Documentos](#próximos-documentos)
 
 ## Estructura del Repositorio
 
