@@ -35,7 +35,7 @@
 
 | **Actividad**                         | **Descripción**                                              | **Estado**       |
 | ------------------------------------ | ------------------------------------------------------------ | ---------------- |
-| Trabajo en la propuesta para Neoris  | Elaborar y afinar la propuesta que será presentada a Neoris. | Pendiente        |
+| [Trabajo en la propuesta para Neoris](https://github.com/p0yo7/MoonTech/blob/main/Trabajo%20en%20la%20propuesta%20para%20Neoris_MoonTech.pdf)  | Elaborar y afinar la propuesta que será presentada a Neoris. | Pendiente        |
 | Preparación Socio Formador           | Preparar el material y plan para el socio formador.          | Pendiente        |
 
 
