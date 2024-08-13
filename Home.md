@@ -30,3 +30,13 @@
 | [Métricas de Entrega](./07-delivery-metrics)           | Documentos relacionados con las métricas de entrega de cada Sprint |
 | [Liberación y Despliegue](./08-release-and-deployment) | Documentos relacionados con la liberación y el despliegue    |
 
+## Actividades
+
+## Actividades
+
+| **Actividad**                         | **Descripción**                                              | **Estado**       |
+| ------------------------------------ | ------------------------------------------------------------ | ---------------- |
+| Trabajo en la propuesta para Neoris  | Elaborar y afinar la propuesta que será presentada a Neoris. | Pendiente        |
+| Preparación Socio Formador           | Preparar el material y plan para el socio formador.          | Pendiente        |
+
+
