@@ -32,7 +32,7 @@
 | [Métricas de Entrega](./07-delivery-metrics)           | Documentos relacionados con las métricas de entrega de cada Sprint |
 | [Liberación y Despliegue](./08-release-and-deployment) | Documentos relacionados con la liberación y el despliegue    |
 
-## Cronograma
+## Actividades
 
 | **Fecha**                  | **Actividad/Documento**                                     | **Descripción**                                              | **Estado**       |
 | -------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------- |
