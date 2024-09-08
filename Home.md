@@ -41,5 +41,5 @@
 | 15 de agosto de 2024        | Workshop Neoris: Metodología Ágil                           | Taller sobre metodología ágil.                               | Pendiente        |
 | 22 de agosto de 2024        | Presentación Inicial                                        | Presentar el proyecto inicial a Neoris.                      | Pendiente        |
 | 25 de agosto de 2024     | Entrega parcial                                             | Entregar un avance parcial del proyecto.                     | Pendiente        |
-| 6 de septiembre de 2024    | Entrega final reto                                          | Presentar la entrega final del reto propuesto por Neoris.    | Pendiente        |
-| 5 de septiembre de 2024    | Presentaciones finales                                      | Realizar las presentaciones finales del proyecto.            | Pendiente        |
+| 6 de septiembre de 2024    | [Entrega final reto](https://github.com/p0yo7/MoonTech/blob/main/EntregaFinal_Moontech.zip)                                          | Presentar la entrega final del reto propuesto por Neoris.    | Pendiente        |
+| 5 de septiembre de 2024    | [Presentaciones finales](https://github.com/p0yo7/MoonTech/blob/main/Presentaci%C3%B3nFinal_Moontech.pdf)                                      | Realizar las presentaciones finales del proyecto.            | Pendiente        |
