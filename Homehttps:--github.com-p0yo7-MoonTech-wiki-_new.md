@@ -39,7 +39,7 @@
 | 8 de agosto de 2024        | [Preparación Socio Formador](https://github.com/p0yo7/MoonTech/blob/main/Preparaci%C3%B3n%20Socio%20Formador%20-%20MoonTech.pdf) | Preparar el material y plan para el socio formador.          | Pendiente        |
 | 15 de agosto de 2024        | Presentación preliminar de su propuesta a Neoris            | Preparar la presentación inicial para Neoris.                 | Pendiente        |
 | 15 de agosto de 2024        | Workshop Neoris: Metodología Ágil                           | Taller sobre metodología ágil.                               | Pendiente        |
-| 22 de agosto de 2024        | Presentación Inicial                                        | Presentar el proyecto inicial a Neoris.                      | Pendiente        |
+| 22 de agosto de 2024        | [Presentación Inicial](https://github.com/p0yo7/MoonTech/blob/main/Presentacion_Inicial.pdf)                                        | Presentar el proyecto inicial a Neoris.                      | Pendiente        |
 | 25 de agosto de 2024     | Entrega parcial                                             | Entregar un avance parcial del proyecto.                     | Pendiente        |
 | 6 de septiembre de 2024    | [Entrega final reto](https://github.com/p0yo7/MoonTech/blob/main/EntregaFinal_Moontech.zip)                                          | Presentar la entrega final del reto propuesto por Neoris.    | Pendiente        |
 | 5 de septiembre de 2024    | [Presentaciones finales](https://github.com/p0yo7/MoonTech/blob/main/Presentaci%C3%B3nFinal_Moontech.pdf)                                      | Realizar las presentaciones finales del proyecto.            | Pendiente        |
