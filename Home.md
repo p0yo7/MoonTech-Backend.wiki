@@ -23,7 +23,7 @@
 | **Tema**                                               | **Descripción**                                              |
 | ------------------------------------------------------ | ------------------------------------------------------------ |
 | [Equipo](./01-team)                                    | **(Backend Developer) Oscar (Sylvia Aurora) Cortes Rojas** - A00825972 <br> **(UI Tester) Luis Fernando Manzanares** - A01283738 <br> **(Scrum Master) Mario Alberto González Méndez** - A00832313 <br> **(Frontend Developer) Andrea Galindo Yáñez** - A01368483 <br> **(Documentation Engineer) Yudith Korina Hernández Palacios** - A00834231 |
-| [Onboarding](./02-onboarding)                          | Documentos relacionados con la integración de nuevos desarrolladores |
+| [Onboarding](./02-onboarding)                          | Documentos relacionados con la integración de nuevos desarrolladores [Asana](https://app.asana.com/0/1208144532880425/1208144173551349) |
 | [Proceso de Desarrollo](./03-development-process)      | Documentos relacionados con el proceso de desarrollo de software |
 | [Arquitectura](./04-architecture)                      | Documentos relacionados con la arquitectura del software     |
 | [Documentos de Diseño](./05-design-docs)               | Documentos relacionados con los diseños de ingeniería        |
